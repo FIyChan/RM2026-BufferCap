@@ -1,0 +1,32 @@
+# Build output
+**/MDK-ARM/SuperCap/
+**/MDK-ARM/Objects/
+**/MDK-ARM/Listings/
+*.o
+*.d
+*.axf
+*.elf
+*.map
+*.lnp
+*.dep
+*.build_log.htm
+*.tmp
+
+# Local IDE and debugger state
+*.uvguix.*
+*.uvoptx
+JLinkLog.txt
+JLinkSettings.ini
+*.bak
+*.log
+.vscode/
+.idea/
+
+# Generated third-party documentation
+**/Drivers/CMSIS/docs/
+
+# Local secrets
+.env
+.env.*
+*.pem
+*.key
